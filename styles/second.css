@@ -1,0 +1,44 @@
+html, body {
+    width: 100%;
+}
+
+h1 {
+    color: rgb(21,21,21);
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+    border: 1px solid red;
+    margin-top: 50px;
+    margin-bottom: 65px;
+    margin-left: 5px;
+}
+
+p {
+    color: rgb(21,21,21);
+    font-family: Arial, sans-serif;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: rgb(21,21,21);
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+    margin-bottom: 35px;
+}
+
+ol p,
+ul p {
+    margin: 0;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.img-container {
+    width: 100px;
+    border: 20px solid red;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
